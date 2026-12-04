@@ -1,7 +1,7 @@
 #[path = "__basic__/mod.rs"]
 mod basic;
 #[path = "../mtds/mod.rs"]
-mod methods;
+mod mtds;
 mod run_suite;
 mod suite_config;
 #[cfg(test)]
