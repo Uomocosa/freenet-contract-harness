@@ -28,8 +28,8 @@ checksum = "d3fb67a6e08acf24fdeccbac2cb6ac4305825bd1f117462e0e6f2f193345ad56"
 
 [[package]]
 name = "atomic-delegate-macros"
-version = "0.0.16"
-source = "git+https://github.com/Uomocosa/lele-rust-linter?tag=v0.0.16#d283534636af3f4950233a3ecfeee257d4a49e96"
+version = "0.0.17"
+source = "git+https://github.com/Uomocosa/lele-rust-linter?tag=v0.0.17#8a5c89e2701744e5f789d78ea1a917b6240a16eb"
 dependencies = [
  "lele-snake-case",
  "proc-macro2",
@@ -581,8 +581,8 @@ checksum = "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb"
 
 [[package]]
 name = "lele-snake-case"
-version = "0.0.16"
-source = "git+https://github.com/Uomocosa/lele-rust-linter?tag=v0.0.16#d283534636af3f4950233a3ecfeee257d4a49e96"
+version = "0.0.17"
+source = "git+https://github.com/Uomocosa/lele-rust-linter?tag=v0.0.17#8a5c89e2701744e5f789d78ea1a917b6240a16eb"
 
 [[package]]
 name = "libc"
