@@ -305,7 +305,7 @@ dependencies = [
 
 [[package]]
 name = "freenet-contract-harness"
-version = "0.0.14"
+version = "0.0.15"
 dependencies = [
  "atomic-delegate-macros",
  "bincode",
